@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ebook - Aprenda a Cortar Cabelo</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+  <style>
+    body {
+      background-color: #fafafa;
+    }
+    header, section, footer {
+      margin-bottom: 3rem;
+    }
+    img {
+      border-radius: 10px;
+    }
+    .price {
+      font-size: 1.5rem;
+      color: #1b7c1b;
+      font-weight: bold;
+    }
+    .buy-btn {
+      background-color: #1b7c1b;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="container-fluid">
+    <ul>
+      <li><strong>Ebook Barber Pro</strong></li>
+    </ul>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#beneficios">Benefícios</a></li>
+      <li><a href="#comprar" role="button" class="contrast">Comprar</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <div class="grid">
+      <section>
+        <hgroup>
+          <h2>Aprenda a Cortar Cabelo</h2>
+          <h3>Domine as técnicas profissionais com nosso ebook completo</h3>
+        </hgroup>
+        <p>Transforme sua paixão por cortes em uma profissão lucrativa. Nosso ebook ensina desde as bases até técnicas avançadas de barbearia moderna.</p>
+
+        <figure>
+          <img src="https://images.unsplash.com/photo-1599937577325-6c5dc1ecf30d?auto=format&fit=crop&w=800&q=80" alt="Ebook de como cortar cabelo">
+        </figure>
+
+        <h3 id="beneficios">O que você vai aprender</h3>
+        <p>✅ Técnicas de corte clássico e degradê <br>
+           ✅ Higiene e manutenção dos instrumentos <br>
+           ✅ Atendimento ao cliente e fidelização <br>
+           ✅ Estratégias para abrir seu próprio salão</p>
+
+        <h3 id="comprar">Adquira agora</h3>
+        <p class="price">Apenas R$19,99</p>
+        <button class="buy-btn" onclick="window.location.href='https://pay.kiwify.com.br/Q7xkv8Q'">Comprar Agora</button>
+      </section>
+    </div>
+  </main>
+
+  <section aria-label="Subscribe example">
+    <div class="container">
+      <article>
+        <hgroup>
+          <h2>Quer receber mais conteúdos sobre barbearia?</h2>
+          <h3>Cadastre-se e receba dicas exclusivas</h3>
+        </hgroup>
+        <form class="grid">
+          <input type="text" id="firstname" name="firstname" placeholder="Seu nome" aria-label="Seu nome" required />
+          <input type="email" id="email" name="email" placeholder="Seu email" aria-label="Seu email" required />
+          <button type="submit" onclick="event.preventDefault()">Inscrever-se</button>
+        </form>
+      </article>
+    </div>
+  </section>
+
+  <footer class="container">
+    <small>
+      <a href="#">Termos de Uso</a> • <a href="#">Política de Privacidade</a>
+    </small>
+  </footer>
+
+
+</body>
+</html>
